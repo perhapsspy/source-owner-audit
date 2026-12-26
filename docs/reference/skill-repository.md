@@ -2,12 +2,12 @@
 
 ## 현재 규칙
 
-- 이 저장소는 `source-owner-audit`라는 독립 스킬 패키지다.
+- 이 저장소는 `source-audit`라는 독립 스킬 패키지다.
 - 기본 README 언어는 한국어이고, 영어 문서는 `README.en.md`에 둔다.
-- 설치 가능한 스킬은 `skills/source-owner-audit/` 아래에 둔다.
+- 설치 가능한 스킬은 `skills/source-audit/` 아래에 둔다.
 - `SKILL.md`는 영문 기본 스킬이며 frontmatter 메타데이터를 가진다.
 - `SKILL.ko.md`는 한국어 페어이며 frontmatter를 넣지 않는다.
-- `skills/source-owner-audit/agents/openai.yaml`은 OpenAI용 인터페이스 메타데이터를 제공한다.
+- `skills/source-audit/agents/openai.yaml`은 OpenAI용 인터페이스 메타데이터를 제공한다.
 - 프로젝트 라이선스는 MIT다.
 - 저장소 로컬 운영 지침은 `AGENTS.md`에 둔다.
 - README는 스킬 저장소 형태를 따른다: 요약, 빠른 시작, 사용 사례, 짧은 지원/라이선스 안내.

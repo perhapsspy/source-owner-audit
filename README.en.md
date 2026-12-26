@@ -1,4 +1,4 @@
-# Source Owner Audit
+# Source Audit
 
 [한국어](README.md) | [English](README.en.md)
 
@@ -20,16 +20,16 @@ It turns broad source-of-truth questions into three concrete answers:
 npx skills add perhapsspy/source-owner-audit
 ```
 
-Or copy `skills/source-owner-audit` into your agent skills directory.
+Or copy `skills/source-audit` into your agent skills directory.
 
 **Use**
 
 ```text
-Use $source-owner-audit. Which code or doc should this API response follow?
+Use $source-audit. Which code or doc should this API response follow?
 
-Use $source-owner-audit to check whether this screen behavior still matches the existing owner. Do not edit files.
+Use $source-audit to check whether this screen behavior still matches the existing owner. Do not edit files.
 
-Use $source-owner-audit to check whether this doc is still true against the current code.
+Use $source-audit to check whether this doc is still true against the current code.
 ```
 
 ## Use When

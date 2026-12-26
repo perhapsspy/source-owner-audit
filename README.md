@@ -1,4 +1,4 @@
-# Source Owner Audit
+# Source Audit
 
 [한국어](README.md) | [English](README.en.md)
 
@@ -20,16 +20,16 @@
 npx skills add perhapsspy/source-owner-audit
 ```
 
-혹은 `skills/source-owner-audit` 폴더를 에이전트 스킬 디렉터리에 직접 복사합니다.
+혹은 `skills/source-audit` 폴더를 에이전트 스킬 디렉터리에 직접 복사합니다.
 
 **바로 사용**
 
 ```text
-$source-owner-audit 이 API 응답은 어느 코드나 문서를 기준으로 맞춰야 해?
+$source-audit 이 API 응답은 어느 코드나 문서를 기준으로 맞춰야 해?
 
-$source-owner-audit 이 화면 동작이 기존 기준과 달라졌는지 봐줘. 파일은 고치지 마.
+$source-audit 이 화면 동작이 기존 기준과 달라졌는지 봐줘. 파일은 고치지 마.
 
-$source-owner-audit 이 문서 결론이 아직 맞는지 현재 코드로 확인해줘.
+$source-audit 이 문서 결론이 아직 맞는지 현재 코드로 확인해줘.
 ```
 
 ## 이런 때 사용
