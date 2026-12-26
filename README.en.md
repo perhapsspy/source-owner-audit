@@ -4,7 +4,7 @@
 
 ## Summary
 
-When it is unclear what a change should follow, `source-owner-audit` finds the relevant code, API, config, or document first. It reports where the current change differs and what still needs a human decision, without editing files.
+Inspect the current authoritative source of a fact, rule, or behavior and its direct consumers. Report confirmed divergences, unresolved evidence and decisions without editing files. Routine source discovery during implementation, design, or review does not need a separate invocation.
 
 It turns broad source-of-truth questions into three concrete answers:
 
