@@ -17,7 +17,7 @@ It turns broad source-of-truth questions into three concrete answers:
 **Install**
 
 ```bash
-npx skills add perhapsspy/source-owner-audit
+npx skills add perhapsspy/source-audit
 ```
 
 Or copy `skills/source-audit` into your agent skills directory.

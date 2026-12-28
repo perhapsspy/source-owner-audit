@@ -17,7 +17,7 @@
 **설치**
 
 ```bash
-npx skills add perhapsspy/source-owner-audit
+npx skills add perhapsspy/source-audit
 ```
 
 혹은 `skills/source-audit` 폴더를 에이전트 스킬 디렉터리에 직접 복사합니다.
